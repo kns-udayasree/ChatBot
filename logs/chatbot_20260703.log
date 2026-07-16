@@ -1,0 +1,63 @@
+2026-07-03 12:05:27 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-03 12:05:27 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-03 12:05:28 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-03 12:05:28 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-03 12:05:28 | INFO     | bvrith_chatbot | Loading knowledge base from: knowledge_base\bvrith.docx
+2026-07-03 12:05:28 | INFO     | bvrith_chatbot | Loaded 1 document(s) from knowledge base
+2026-07-03 12:05:28 | INFO     | bvrith_chatbot | Preprocessing 1 document(s)
+2026-07-03 12:05:28 | INFO     | bvrith_chatbot | Preprocessing complete. Output: 1 document(s)
+2026-07-03 12:05:28 | INFO     | bvrith_chatbot | Chunking 1 document(s) with chunk_size=1000, overlap=200
+2026-07-03 12:05:28 | INFO     | bvrith_chatbot | Created 256 chunks
+2026-07-03 12:05:28 | INFO     | bvrith_chatbot | Creating new ChromaDB at: vector_db with 256 documents
+2026-07-03 12:05:37 | INFO     | bvrith_chatbot | ChromaDB created and persisted successfully
+2026-07-03 12:05:37 | INFO     | bvrith_chatbot | Pipeline fully initialized in 9.52s
+2026-07-03 12:08:52 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-03 12:08:52 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-03 12:08:53 | INFO     | bvrith_chatbot | Loading existing ChromaDB from: vector_db
+2026-07-03 12:08:53 | INFO     | bvrith_chatbot | ChromaDB loaded successfully
+2026-07-03 12:08:53 | INFO     | bvrith_chatbot | Pipeline initialized in 0.84s
+2026-07-03 12:08:53 | INFO     | bvrith_chatbot | Retrieving top 5 chunks for query: Tell me about the college...
+2026-07-03 12:08:54 | INFO     | bvrith_chatbot | Retrieved 5 chunks
+2026-07-03 12:08:54 | INFO     | bvrith_chatbot | Generating LLM response...
+2026-07-03 12:09:00 | INFO     | bvrith_chatbot | LLM response generated in 5.78s
+2026-07-03 12:09:59 | INFO     | bvrith_chatbot | Deleted ChromaDB directory: vector_db
+2026-07-03 12:10:24 | WARNING  | bvrith_chatbot | ChromaDB directory does not exist: vector_db
+2026-07-03 12:10:24 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-03 12:10:24 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-03 12:10:25 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-03 12:10:25 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-03 12:10:25 | INFO     | bvrith_chatbot | Loading knowledge base from: knowledge_base\bvrith.docx
+2026-07-03 12:10:25 | INFO     | bvrith_chatbot | Loaded 1 document(s) from knowledge base
+2026-07-03 12:10:25 | INFO     | bvrith_chatbot | Preprocessing 1 document(s)
+2026-07-03 12:10:25 | INFO     | bvrith_chatbot | Preprocessing complete. Output: 1 document(s)
+2026-07-03 12:10:25 | INFO     | bvrith_chatbot | Chunking 1 document(s) with chunk_size=1000, overlap=200
+2026-07-03 12:10:25 | INFO     | bvrith_chatbot | Created 256 chunks
+2026-07-03 12:10:25 | INFO     | bvrith_chatbot | Creating new ChromaDB at: vector_db with 256 documents
+2026-07-03 12:10:33 | INFO     | bvrith_chatbot | ChromaDB created and persisted successfully
+2026-07-03 12:10:33 | INFO     | bvrith_chatbot | Pipeline fully initialized in 9.32s
+2026-07-03 12:10:33 | INFO     | bvrith_chatbot | Retrieving top 5 chunks for query: Tell me about CSE department...
+2026-07-03 12:10:34 | INFO     | bvrith_chatbot | Retrieved 5 chunks
+2026-07-03 12:10:34 | INFO     | bvrith_chatbot | Generating LLM response...
+2026-07-03 12:10:37 | INFO     | bvrith_chatbot | LLM response generated in 3.32s
+2026-07-03 12:10:37 | INFO     | bvrith_chatbot | Retrieving top 5 chunks for query: What is the fee structure?...
+2026-07-03 12:10:37 | INFO     | bvrith_chatbot | Retrieved 5 chunks
+2026-07-03 12:10:37 | INFO     | bvrith_chatbot | Generating LLM response...
+2026-07-03 12:10:52 | INFO     | bvrith_chatbot | LLM response generated in 14.35s
+2026-07-03 12:11:05 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-03 12:11:05 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-03 12:11:05 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-03 12:11:07 | INFO     | bvrith_chatbot | Loading existing ChromaDB from: vector_db
+2026-07-03 12:11:07 | INFO     | bvrith_chatbot | ChromaDB loaded successfully
+2026-07-03 12:11:07 | INFO     | bvrith_chatbot | Pipeline initialized in 1.86s
+2026-07-03 12:13:05 | INFO     | bvrith_chatbot | Retrieving top 5 chunks for query: can u give details about placements...
+2026-07-03 12:13:07 | INFO     | bvrith_chatbot | Retrieved 5 chunks
+2026-07-03 12:13:07 | INFO     | bvrith_chatbot | Generating LLM response...
+2026-07-03 12:13:13 | INFO     | bvrith_chatbot | LLM response generated in 6.10s
+2026-07-03 12:13:46 | INFO     | bvrith_chatbot | Retrieving top 5 chunks for query: whats the highest package?...
+2026-07-03 12:13:46 | INFO     | bvrith_chatbot | Retrieved 5 chunks
+2026-07-03 12:13:46 | INFO     | bvrith_chatbot | Generating LLM response...
+2026-07-03 12:13:48 | INFO     | bvrith_chatbot | LLM response generated in 2.15s
+2026-07-03 12:14:38 | INFO     | bvrith_chatbot | Retrieving top 5 chunks for query: who is cse hod?...
+2026-07-03 12:14:38 | INFO     | bvrith_chatbot | Retrieved 5 chunks
+2026-07-03 12:14:38 | INFO     | bvrith_chatbot | Generating LLM response...
+2026-07-03 12:14:41 | INFO     | bvrith_chatbot | LLM response generated in 2.29s

@@ -1,0 +1,67 @@
+2026-07-04 10:16:04 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-04 10:16:04 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-04 10:16:04 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-04 10:16:06 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-04 10:16:06 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-04 10:16:06 | ERROR    | bvrith_chatbot | Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 10:16:06 | ERROR    | bvrith_chatbot | Knowledge base not found: Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 10:16:06 | INFO     | bvrith_chatbot | Pipeline fully initialized in 2.33s
+2026-07-04 10:18:38 | INFO     | bvrith_chatbot | Starting knowledge base refresh...
+2026-07-04 10:18:38 | ERROR    | bvrith_chatbot | Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 10:18:38 | ERROR    | bvrith_chatbot | Knowledge base not found: Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 10:23:04 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-04 10:23:04 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-04 10:23:04 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-04 10:23:10 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-04 10:23:10 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-04 10:23:10 | ERROR    | bvrith_chatbot | Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 10:23:10 | ERROR    | bvrith_chatbot | Knowledge base not found: Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 10:23:10 | INFO     | bvrith_chatbot | Pipeline fully initialized in 5.81s
+2026-07-04 11:32:01 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-04 11:32:01 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-04 11:32:01 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-04 11:32:02 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-04 11:32:02 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-04 11:32:02 | ERROR    | bvrith_chatbot | Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:32:02 | ERROR    | bvrith_chatbot | Knowledge base not found: Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:32:02 | INFO     | bvrith_chatbot | Pipeline fully initialized in 0.59s
+2026-07-04 11:34:08 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-04 11:34:08 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-04 11:34:08 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-04 11:34:08 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-04 11:34:08 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-04 11:34:08 | ERROR    | bvrith_chatbot | Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:34:08 | ERROR    | bvrith_chatbot | Knowledge base not found: Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:34:08 | INFO     | bvrith_chatbot | Pipeline fully initialized in 0.56s
+2026-07-04 11:34:18 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-04 11:34:18 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-04 11:34:18 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-04 11:34:18 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-04 11:34:18 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-04 11:34:18 | ERROR    | bvrith_chatbot | Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:34:18 | ERROR    | bvrith_chatbot | Knowledge base not found: Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:34:18 | INFO     | bvrith_chatbot | Pipeline fully initialized in 0.58s
+2026-07-04 11:37:58 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-04 11:37:58 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-04 11:37:58 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-04 11:37:59 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-04 11:37:59 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-04 11:37:59 | ERROR    | bvrith_chatbot | Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:37:59 | ERROR    | bvrith_chatbot | Knowledge base not found: Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:37:59 | INFO     | bvrith_chatbot | Pipeline fully initialized in 0.52s
+2026-07-04 11:38:14 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-04 11:38:14 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-04 11:38:14 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-04 11:38:14 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-04 11:38:14 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-04 11:38:14 | ERROR    | bvrith_chatbot | Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:38:14 | ERROR    | bvrith_chatbot | Knowledge base not found: Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:38:14 | INFO     | bvrith_chatbot | Pipeline fully initialized in 0.60s
+2026-07-04 11:39:41 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-04 11:39:41 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-04 11:39:41 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-04 11:39:41 | INFO     | bvrith_chatbot | No existing ChromaDB found
+2026-07-04 11:39:41 | INFO     | bvrith_chatbot | No vector store found. Building from knowledge base...
+2026-07-04 11:39:41 | ERROR    | bvrith_chatbot | Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:39:41 | ERROR    | bvrith_chatbot | Knowledge base not found: Knowledge base file not found: knowledge_base\bvrith.docx
+2026-07-04 11:39:41 | INFO     | bvrith_chatbot | Pipeline fully initialized in 0.57s

@@ -1,0 +1,42 @@
+2026-07-09 10:14:53 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-09 10:14:53 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-09 10:14:53 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-09 10:14:56 | INFO     | bvrith_chatbot | Loading existing ChromaDB from: E:\ChatBot\vector_db
+2026-07-09 10:14:58 | INFO     | bvrith_chatbot | ChromaDB loaded successfully
+2026-07-09 10:14:58 | INFO     | bvrith_chatbot | Pipeline initialized in 4.71s
+2026-07-09 10:15:08 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-09 10:15:08 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-09 10:15:08 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-09 10:15:09 | INFO     | bvrith_chatbot | Loading existing ChromaDB from: E:\ChatBot\vector_db
+2026-07-09 10:15:09 | INFO     | bvrith_chatbot | ChromaDB loaded successfully
+2026-07-09 10:15:09 | INFO     | bvrith_chatbot | Pipeline initialized in 0.92s
+2026-07-09 10:15:21 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-09 10:15:21 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-09 10:15:21 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-09 10:15:22 | INFO     | bvrith_chatbot | Loading existing ChromaDB from: E:\ChatBot\vector_db
+2026-07-09 10:15:22 | INFO     | bvrith_chatbot | ChromaDB loaded successfully
+2026-07-09 10:15:22 | INFO     | bvrith_chatbot | Pipeline initialized in 0.89s
+2026-07-09 10:15:22 | INFO     | bvrith_chatbot | Retrieving top 5 chunks for query: what is the college name?...
+2026-07-09 10:15:26 | INFO     | bvrith_chatbot | Retrieved 5 chunks
+2026-07-09 10:15:26 | INFO     | bvrith_chatbot | Generating LLM response...
+2026-07-09 10:15:43 | INFO     | bvrith_chatbot | LLM response generated in 16.81s
+2026-07-09 10:15:55 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-09 10:15:55 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-09 10:15:55 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-09 10:15:56 | INFO     | bvrith_chatbot | Loading existing ChromaDB from: E:\ChatBot\vector_db
+2026-07-09 10:15:56 | INFO     | bvrith_chatbot | ChromaDB loaded successfully
+2026-07-09 10:15:56 | INFO     | bvrith_chatbot | Pipeline initialized in 0.91s
+2026-07-09 10:15:56 | INFO     | bvrith_chatbot | Retrieving top 5 chunks for query: who is the principal?...
+2026-07-09 10:15:58 | INFO     | bvrith_chatbot | Retrieved 5 chunks
+2026-07-09 10:15:58 | INFO     | bvrith_chatbot | Generating LLM response...
+2026-07-09 10:16:03 | INFO     | bvrith_chatbot | LLM response generated in 4.62s
+2026-07-09 10:17:12 | INFO     | bvrith_chatbot | Initializing pipeline from Streamlit frontend
+2026-07-09 10:17:12 | INFO     | bvrith_chatbot | Initializing RAG Pipeline...
+2026-07-09 10:17:12 | INFO     | bvrith_chatbot | Initializing embedding model: text-embedding-3-small
+2026-07-09 10:17:13 | INFO     | bvrith_chatbot | Loading existing ChromaDB from: E:\ChatBot\vector_db
+2026-07-09 10:17:13 | INFO     | bvrith_chatbot | ChromaDB loaded successfully
+2026-07-09 10:17:13 | INFO     | bvrith_chatbot | Pipeline initialized in 0.87s
+2026-07-09 10:17:13 | INFO     | bvrith_chatbot | Retrieving top 5 chunks for query: who is the hod of CSE?...
+2026-07-09 10:17:24 | INFO     | bvrith_chatbot | Retrieved 5 chunks
+2026-07-09 10:17:24 | INFO     | bvrith_chatbot | Generating LLM response...
+2026-07-09 10:17:34 | INFO     | bvrith_chatbot | LLM response generated in 9.67s
